@@ -1,0 +1,1 @@
+https://en.wikipedia.org/wiki/Interface-based_programming
